@@ -119,11 +119,11 @@ The full list is on [my website](https://shreyshrivastava.com/projects.html).
 What I’ve been working on lately, pulled from my own commit messages in my public repos. Each line links to the change.
 
 <!-- RECENT-COMMITS:START -->
-- **2026-11-28** — Bina Line: voice-first OPD receptionist \(Seva\) · [bina-line](https://github.com/shreyshrivastava/bina-line) · [view commit](https://github.com/shreyshrivastava/bina-line/commit/95e0a05af81a45cf87f9d401f622d631856b38a9)
-- **2026-11-25** — Shorter section headlines and desktop-matching animation on phones · [shreyshrivastava.github.io](https://github.com/shreyshrivastava/shreyshrivastava.github.io) · [view commit](https://github.com/shreyshrivastava/shreyshrivastava.github.io/commit/4438766c291f535f4360fc8a6b66847a7f069bfb)
-- **2026-11-25** — Rewrite content for recruiters, trim to ten projects, new logo · [shreyshrivastava.github.io](https://github.com/shreyshrivastava/shreyshrivastava.github.io) · [view commit](https://github.com/shreyshrivastava/shreyshrivastava.github.io/commit/cf0c0c9d34da24d780076955e214e66f593a048b)
-- **2026-11-10** — Redesign the demo interface and rewrite the README \(\#4\) · [ai-healthcare-intel-engine](https://github.com/shreyshrivastava/ai-healthcare-intel-engine) · [view commit](https://github.com/shreyshrivastava/ai-healthcare-intel-engine/commit/41fbd572fe8e67fe0d693e2fb0b5a4e344ef2748)
-- **2026-11-10** — Redesign the demo interface and rewrite the README · [ai-healthcare-intel-engine](https://github.com/shreyshrivastava/ai-healthcare-intel-engine) · [view commit](https://github.com/shreyshrivastava/ai-healthcare-intel-engine/commit/73debd1369f7a32c54323a978e3a201e9299df75)
+- **2026-11-28** — Voice-first start, spoken consent, voice-only name correction · [bina-line](https://github.com/shreyshrivastava/bina-line) · [view commit](https://github.com/shreyshrivastava/bina-line/commit/c5a39d84314294a5a6b3b476015de4f30d4f8d8e)
+- **2026-11-28** — One language per tab; English voice says &quot;Namaste&quot; · [bina-line](https://github.com/shreyshrivastava/bina-line) · [view commit](https://github.com/shreyshrivastava/bina-line/commit/a0df8b349865e0357c408e93ebd985cb63ea0d4c)
+- **2026-11-28** — Polite prompts; send only Devanagari to the Hindi voice · [bina-line](https://github.com/shreyshrivastava/bina-line) · [view commit](https://github.com/shreyshrivastava/bina-line/commit/2d2f7178f883c63c0c251068edaeb502334d3d88)
+- **2026-11-28** — Handle small talk and off-topic requests · [bina-line](https://github.com/shreyshrivastava/bina-line) · [view commit](https://github.com/shreyshrivastava/bina-line/commit/5e4bb109f62f1e721225870a1aa77d04e564db20)
+- **2026-11-28** — Ignore Python cache · [bina-line](https://github.com/shreyshrivastava/bina-line) · [view commit](https://github.com/shreyshrivastava/bina-line/commit/486d279e57c7465ffbb78fde891b53631f9c8c88)
 <!-- RECENT-COMMITS:END -->
 
 ### Active repositories
