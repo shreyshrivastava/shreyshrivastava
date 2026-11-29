@@ -129,9 +129,9 @@ What I’ve been working on lately, pulled from my own commit messages in my pub
 ### Active repositories
 
 <!-- RECENT-REPOS:START -->
-- [bina-line](https://github.com/shreyshrivastava/bina-line) — Seva: a voice-first receptionist for government hospital OPDs \(Hindi, English, Hinglish\). docker compose up, no API keys.
-- [shreyshrivastava](https://github.com/shreyshrivastava/shreyshrivastava) — Config files for my GitHub profile.
 - [bhopal-crime-safety-intelligence](https://github.com/shreyshrivastava/bhopal-crime-safety-intelligence) — Interactive geospatial crime mapping, police proximity analysis, and civic safety intelligence dashboard for Bhopal, MP
+- [shreyshrivastava](https://github.com/shreyshrivastava/shreyshrivastava) — Config files for my GitHub profile.
+- [bina-line](https://github.com/shreyshrivastava/bina-line) — Seva: a voice-first receptionist for government hospital OPDs \(Hindi, English, Hinglish\). docker compose up, no API keys.
 - [agent-ops](https://github.com/shreyshrivastava/agent-ops) — A coding agent that runs on your laptop with a local model \(Ollama\) and asks before every file change or command.
 - [shreyshrivastava.github.io](https://github.com/shreyshrivastava/shreyshrivastava.github.io) — Explore the repository and its latest changes.
 <!-- RECENT-REPOS:END -->
