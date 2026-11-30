@@ -119,19 +119,19 @@ The full list is on [my website](https://shreyshrivastava.com/projects.html).
 What I’ve been working on lately, pulled from my own commit messages in my public repos. Each line links to the change.
 
 <!-- RECENT-COMMITS:START -->
-- **2026-11-29** — Echo guard, honest consent, typing option, laptop layout, design refresh · [bina-line](https://github.com/shreyshrivastava/bina-line) · [view commit](https://github.com/shreyshrivastava/bina-line/commit/e0bff55c866264c451ece139c686d62266000699)
-- **2026-11-28** — Voice-first start, spoken consent, voice-only name correction · [bina-line](https://github.com/shreyshrivastava/bina-line) · [view commit](https://github.com/shreyshrivastava/bina-line/commit/c5a39d84314294a5a6b3b476015de4f30d4f8d8e)
-- **2026-11-28** — One language per tab; English voice says &quot;Namaste&quot; · [bina-line](https://github.com/shreyshrivastava/bina-line) · [view commit](https://github.com/shreyshrivastava/bina-line/commit/a0df8b349865e0357c408e93ebd985cb63ea0d4c)
-- **2026-11-28** — Polite prompts; send only Devanagari to the Hindi voice · [bina-line](https://github.com/shreyshrivastava/bina-line) · [view commit](https://github.com/shreyshrivastava/bina-line/commit/2d2f7178f883c63c0c251068edaeb502334d3d88)
-- **2026-11-28** — Handle small talk and off-topic requests · [bina-line](https://github.com/shreyshrivastava/bina-line) · [view commit](https://github.com/shreyshrivastava/bina-line/commit/5e4bb109f62f1e721225870a1aa77d04e564db20)
+- **2026-11-30** — Add an .env.example · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/1e080e055a7df59443e36793192148ad356d440e)
+- **2026-11-30** — Link the demo video and update the deck · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/18987238fccb10e7571614507ff3c745ccaaa5eb)
+- **2026-11-30** — Make Docker the clear way to install · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/87fed014562017b3272cd4feb896068face90592)
+- **2026-11-30** — Keep docs and local recordings out of the Docker build · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/041e3b1a6b505b611b180e645c37494e66412ce4)
+- **2026-11-30** — Rewrite the README for the hackathon and fix answers getting lost · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/a1076e799b63aad95b46c97a820a7b24abf9acf1)
 <!-- RECENT-COMMITS:END -->
 
 ### Active repositories
 
 <!-- RECENT-REPOS:START -->
-- [bhopal-crime-safety-intelligence](https://github.com/shreyshrivastava/bhopal-crime-safety-intelligence) — Interactive geospatial crime mapping, police proximity analysis, and civic safety intelligence dashboard for Bhopal, MP
+- [binaline](https://github.com/shreyshrivastava/binaline) — Seva: a voice-first receptionist for every hospital and clinic in India \(Hindi, English, Hinglish\). docker compose up, no API keys.
 - [shreyshrivastava](https://github.com/shreyshrivastava/shreyshrivastava) — Config files for my GitHub profile.
-- [bina-line](https://github.com/shreyshrivastava/bina-line) — Seva: a voice-first receptionist for government hospital OPDs \(Hindi, English, Hinglish\). docker compose up, no API keys.
+- [bhopal-crime-safety-intelligence](https://github.com/shreyshrivastava/bhopal-crime-safety-intelligence) — Interactive geospatial crime mapping, police proximity analysis, and civic safety intelligence dashboard for Bhopal, MP
 - [agent-ops](https://github.com/shreyshrivastava/agent-ops) — A coding agent that runs on your laptop with a local model \(Ollama\) and asks before every file change or command.
 - [shreyshrivastava.github.io](https://github.com/shreyshrivastava/shreyshrivastava.github.io) — Explore the repository and its latest changes.
 <!-- RECENT-REPOS:END -->
