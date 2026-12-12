@@ -119,18 +119,18 @@ The full list is on [my website](https://shreyshrivastava.com/projects.html).
 What I’ve been working on lately, pulled from my own commit messages in my public repos. Each line links to the change.
 
 <!-- RECENT-COMMITS:START -->
-- **2026-12-08** — Replace the old README clips with fresh screenshots of every screen · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/f7ad6c4472200475f72ccf09a645387c134a2cce)
-- **2026-12-08** — Make setup a proper first-run flow with links to every screen · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/4540018a5bbc6406966f664bad4d29d6662101ca)
-- **2026-12-08** — Add a way back in when the staff PIN is forgotten · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/b83f720defb5d89a1636c5e1b7aa4e17c9156c5e)
-- **2026-12-08** — Let Seva talk naturally on a local model, offline · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/5f81554aace6adc01f3ed4daccb8f9e0e038817b)
-- **2026-11-30** — Add an .env.example · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/1e080e055a7df59443e36793192148ad356d440e)
+- **2026-12-13** — Keep the doctor&\#x27;s name out of the patient&\#x27;s, and open all three screens · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/df039c7100aed716b00dd497882baa1586cda565)
+- **2026-12-12** — Add a one-page list of the rules Bina Line follows · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/a63917bdd9d799fc6a4d1e5a067b77875c3c267d)
+- **2026-12-12** — Understand gudgud, latrine patli, peshab mein jalan and jhunjhuni · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/c5eff66661006f72edebddc400cd97f4b84523fd)
+- **2026-12-12** — Tighten the guardrails in Hindi, Hinglish and English · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/2c599e7c2d3d8769e8640021a73c2f7883489513)
+- **2026-12-12** — Book by department, correct a name any time, and clean up Hinglish and English · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/519465954de453aee58c5381c6abda22cb277b49)
 <!-- RECENT-COMMITS:END -->
 
 ### Active repositories
 
 <!-- RECENT-REPOS:START -->
-- [shreyshrivastava](https://github.com/shreyshrivastava/shreyshrivastava) — Config files for my GitHub profile.
 - [binaline](https://github.com/shreyshrivastava/binaline) — Seva: a voice-first receptionist for every hospital and clinic in India \(Hindi, English, Hinglish\). docker compose up, no API keys.
+- [shreyshrivastava](https://github.com/shreyshrivastava/shreyshrivastava) — Config files for my GitHub profile.
 - [agent-ops](https://github.com/shreyshrivastava/agent-ops) — A coding agent that runs on your laptop with a local model \(Ollama\) and asks before every file change or command.
 - [bhopal-crime-safety-intelligence](https://github.com/shreyshrivastava/bhopal-crime-safety-intelligence) — Interactive geospatial crime mapping, police proximity analysis, and civic safety intelligence dashboard for Bhopal, MP
 - [shreyshrivastava.github.io](https://github.com/shreyshrivastava/shreyshrivastava.github.io) — Explore the repository and its latest changes.
