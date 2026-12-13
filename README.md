@@ -119,11 +119,11 @@ The full list is on [my website](https://shreyshrivastava.com/projects.html).
 What I’ve been working on lately, pulled from my own commit messages in my public repos. Each line links to the change.
 
 <!-- RECENT-COMMITS:START -->
-- **2026-12-13** — Keep the doctor&\#x27;s name out of the patient&\#x27;s, and open all three screens · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/df039c7100aed716b00dd497882baa1586cda565)
-- **2026-12-12** — Add a one-page list of the rules Bina Line follows · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/a63917bdd9d799fc6a4d1e5a067b77875c3c267d)
-- **2026-12-12** — Understand gudgud, latrine patli, peshab mein jalan and jhunjhuni · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/c5eff66661006f72edebddc400cd97f4b84523fd)
-- **2026-12-12** — Tighten the guardrails in Hindi, Hinglish and English · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/2c599e7c2d3d8769e8640021a73c2f7883489513)
-- **2026-12-12** — Book by department, correct a name any time, and clean up Hinglish and English · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/519465954de453aee58c5381c6abda22cb277b49)
+- **2026-12-13** — Understand more of what speech recognition actually writes · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/6cbe5f99a22430f6b8e52ca30ffa3687a33991b3)
+- **2026-12-13** — Let patients correct their name at any point · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/422d76842a0060b87cc59850836ce5dfda1e95da)
+- **2026-12-13** — Add a pause button to the kiosk · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/5e85305810981a3c7c5962b162da30833c7586fa)
+- **2026-12-13** — Treat fast breathing as an emergency however it&\#x27;s spelled · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/c0b0da5654058b6f858811c5d24649fcbfba0a20)
+- **2026-12-13** — Show staff why a patient was moved up the queue · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/19a59e375421f7b34362df219b7a3b36940ca179)
 <!-- RECENT-COMMITS:END -->
 
 ### Active repositories
