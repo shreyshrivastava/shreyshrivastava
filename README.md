@@ -119,11 +119,11 @@ The full list is on [my website](https://shreyshrivastava.com/projects.html).
 What I’ve been working on lately, pulled from my own commit messages in my public repos. Each line links to the change.
 
 <!-- RECENT-COMMITS:START -->
+- **2026-12-13** — Keep each language tab in its own language, and catch misheard breathing emergencies · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/acf92583e30a56d544bdd84a8821b1ef095383f6)
+- **2026-12-13** — Write the model name as Gemma 3 \(4B\) · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/cbe6a8c11533d9fa05959622edbd0b99a13c4ca2)
 - **2026-12-13** — Understand more of what speech recognition actually writes · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/6cbe5f99a22430f6b8e52ca30ffa3687a33991b3)
 - **2026-12-13** — Let patients correct their name at any point · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/422d76842a0060b87cc59850836ce5dfda1e95da)
 - **2026-12-13** — Add a pause button to the kiosk · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/5e85305810981a3c7c5962b162da30833c7586fa)
-- **2026-12-13** — Treat fast breathing as an emergency however it&\#x27;s spelled · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/c0b0da5654058b6f858811c5d24649fcbfba0a20)
-- **2026-12-13** — Show staff why a patient was moved up the queue · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/19a59e375421f7b34362df219b7a3b36940ca179)
 <!-- RECENT-COMMITS:END -->
 
 ### Active repositories
