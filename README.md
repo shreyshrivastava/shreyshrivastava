@@ -119,21 +119,21 @@ The full list is on [my website](https://shreyshrivastava.com/projects.html).
 What I’ve been working on lately, pulled from my own commit messages in my public repos. Each line links to the change.
 
 <!-- RECENT-COMMITS:START -->
+- **2026-12-17** — Feature three projects with working videos · [shreyshrivastava.github.io](https://github.com/shreyshrivastava/shreyshrivastava.github.io) · [view commit](https://github.com/shreyshrivastava/shreyshrivastava.github.io/commit/461150ab023249d1b250f01054049de06b08749d)
+- **2026-12-17** — Add Bina Line \(featured first\) and Aftercall with screenshots · [shreyshrivastava.github.io](https://github.com/shreyshrivastava/shreyshrivastava.github.io) · [view commit](https://github.com/shreyshrivastava/shreyshrivastava.github.io/commit/f6adb60c9234f0b09d09606c47e506eead607f35)
 - **2026-12-13** — Keep each language tab in its own language, and catch misheard breathing emergencies · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/acf92583e30a56d544bdd84a8821b1ef095383f6)
 - **2026-12-13** — Write the model name as Gemma 3 \(4B\) · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/cbe6a8c11533d9fa05959622edbd0b99a13c4ca2)
 - **2026-12-13** — Understand more of what speech recognition actually writes · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/6cbe5f99a22430f6b8e52ca30ffa3687a33991b3)
-- **2026-12-13** — Let patients correct their name at any point · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/422d76842a0060b87cc59850836ce5dfda1e95da)
-- **2026-12-13** — Add a pause button to the kiosk · [binaline](https://github.com/shreyshrivastava/binaline) · [view commit](https://github.com/shreyshrivastava/binaline/commit/5e85305810981a3c7c5962b162da30833c7586fa)
 <!-- RECENT-COMMITS:END -->
 
 ### Active repositories
 
 <!-- RECENT-REPOS:START -->
+- [shreyshrivastava.github.io](https://github.com/shreyshrivastava/shreyshrivastava.github.io) — Explore the repository and its latest changes.
 - [shreyshrivastava](https://github.com/shreyshrivastava/shreyshrivastava) — Config files for my GitHub profile.
 - [binaline](https://github.com/shreyshrivastava/binaline) — Seva: a voice-first receptionist for every hospital and clinic in India \(Hindi, English, Hinglish\). docker compose up, no API keys.
 - [agent-ops](https://github.com/shreyshrivastava/agent-ops) — A coding agent that runs on your laptop with a local model \(Ollama\) and asks before every file change or command.
 - [bhopal-crime-safety-intelligence](https://github.com/shreyshrivastava/bhopal-crime-safety-intelligence) — Interactive geospatial crime mapping, police proximity analysis, and civic safety intelligence dashboard for Bhopal, MP
-- [shreyshrivastava.github.io](https://github.com/shreyshrivastava/shreyshrivastava.github.io) — Explore the repository and its latest changes.
 <!-- RECENT-REPOS:END -->
 
 ---
