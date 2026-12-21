@@ -119,21 +119,21 @@ The full list is on [my website](https://shreyshrivastava.com/projects.html).
 What I’ve been working on lately, pulled from my own commit messages in my public repos. Each line links to the change.
 
 <!-- RECENT-COMMITS:START -->
+- **2026-12-21** — Add attack tests, obedient helpers, extra\_tests suite · [Security-agent-Bob-testing](https://github.com/shreyshrivastava/Security-agent-Bob-testing) · [view commit](https://github.com/shreyshrivastava/Security-agent-Bob-testing/commit/70da41c2d4ccd755827534fe9d23bf8d91c90508)
+- **2026-12-21** — Fix the five weak spots in the sales assistant · [Security-agent-Bob-testing](https://github.com/shreyshrivastava/Security-agent-Bob-testing) · [view commit](https://github.com/shreyshrivastava/Security-agent-Bob-testing/commit/60512d4e8e8c9d60411b366b083f21bd76bfcc10)
 - **2026-12-18** — Merge origin/main into real-official-data · [bhopal-crime-safety-intelligence](https://github.com/shreyshrivastava/bhopal-crime-safety-intelligence) · [view commit](https://github.com/shreyshrivastava/bhopal-crime-safety-intelligence/commit/25156149123e75786a227f40d4d744bdc15cf19a)
 - **2026-12-18** — Fix refresh failure and add fallback sources, all police posts and risk analysis · [bhopal-crime-safety-intelligence](https://github.com/shreyshrivastava/bhopal-crime-safety-intelligence) · [view commit](https://github.com/shreyshrivastava/bhopal-crime-safety-intelligence/commit/20f0e66fcb58c181e1616007f0393450040b378e)
 - **2026-12-18** — Simplify Education headline · [shreyshrivastava.github.io](https://github.com/shreyshrivastava/shreyshrivastava.github.io) · [view commit](https://github.com/shreyshrivastava/shreyshrivastava.github.io/commit/691ed6a16711b5d059964d47fb2308d3560fe19b)
-- **2026-12-18** — Add Awards and honors page and Scaler hackathon for Bina Line · [shreyshrivastava.github.io](https://github.com/shreyshrivastava/shreyshrivastava.github.io) · [view commit](https://github.com/shreyshrivastava/shreyshrivastava.github.io/commit/ca09ee951278466ef14529db48f99b2cfe15d797)
-- **2026-12-17** — Feature three projects with working videos · [shreyshrivastava.github.io](https://github.com/shreyshrivastava/shreyshrivastava.github.io) · [view commit](https://github.com/shreyshrivastava/shreyshrivastava.github.io/commit/461150ab023249d1b250f01054049de06b08749d)
 <!-- RECENT-COMMITS:END -->
 
 ### Active repositories
 
 <!-- RECENT-REPOS:START -->
+- [Security-agent-Bob-testing](https://github.com/shreyshrivastava/Security-agent-Bob-testing) — Explore the repository and its latest changes.
 - [shreyshrivastava](https://github.com/shreyshrivastava/shreyshrivastava) — Config files for my GitHub profile.
 - [bhopal-crime-safety-intelligence](https://github.com/shreyshrivastava/bhopal-crime-safety-intelligence) — Interactive geospatial crime mapping, police proximity analysis, and civic safety intelligence dashboard for Bhopal, MP
 - [shreyshrivastava.github.io](https://github.com/shreyshrivastava/shreyshrivastava.github.io) — Explore the repository and its latest changes.
 - [binaline](https://github.com/shreyshrivastava/binaline) — Seva: a voice-first receptionist for every hospital and clinic in India \(Hindi, English, Hinglish\). docker compose up, no API keys.
-- [agent-ops](https://github.com/shreyshrivastava/agent-ops) — A coding agent that runs on your laptop with a local model \(Ollama\) and asks before every file change or command.
 <!-- RECENT-REPOS:END -->
 
 ---
