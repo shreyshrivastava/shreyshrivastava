@@ -129,8 +129,8 @@ What I’ve been working on lately, pulled from my own commit messages in my pub
 ### Active repositories
 
 <!-- RECENT-REPOS:START -->
-- [Security-agent-Bob-testing](https://github.com/shreyshrivastava/Security-agent-Bob-testing) — Explore the repository and its latest changes.
 - [shreyshrivastava](https://github.com/shreyshrivastava/shreyshrivastava) — Config files for my GitHub profile.
+- [Security-agent-Bob-testing](https://github.com/shreyshrivastava/Security-agent-Bob-testing) — Explore the repository and its latest changes.
 - [bhopal-crime-safety-intelligence](https://github.com/shreyshrivastava/bhopal-crime-safety-intelligence) — Interactive geospatial crime mapping, police proximity analysis, and civic safety intelligence dashboard for Bhopal, MP
 - [shreyshrivastava.github.io](https://github.com/shreyshrivastava/shreyshrivastava.github.io) — Explore the repository and its latest changes.
 - [binaline](https://github.com/shreyshrivastava/binaline) — Seva: a voice-first receptionist for every hospital and clinic in India \(Hindi, English, Hinglish\). docker compose up, no API keys.
