@@ -119,19 +119,19 @@ The full list is on [my website](https://shreyshrivastava.com/projects.html).
 What I’ve been working on lately, pulled from my own commit messages in my public repos. Each line links to the change.
 
 <!-- RECENT-COMMITS:START -->
+- **2026-12-29** — Refined everything · [aftercall](https://github.com/shreyshrivastava/aftercall) · [view commit](https://github.com/shreyshrivastava/aftercall/commit/6ef4d7f7f229f60e29a623a7fc7ad37c316426a8)
 - **2026-12-29** — Make the test report easier to read · [aftercall](https://github.com/shreyshrivastava/aftercall) · [view commit](https://github.com/shreyshrivastava/aftercall/commit/d075ad273b373fd4d8b5ad6fd5317a42e521fc4e)
 - **2026-12-28** — Catch more emergencies and respect stop calling requests · [aftercall](https://github.com/shreyshrivastava/aftercall) · [view commit](https://github.com/shreyshrivastava/aftercall/commit/bc4ddb371b133c75f7705cfb3b3d28220406881f)
 - **2026-12-28** — End calls politely and show live calls to staff · [aftercall](https://github.com/shreyshrivastava/aftercall) · [view commit](https://github.com/shreyshrivastava/aftercall/commit/145fc1a58744ed273900ea928cfaf5c68afe88e0)
 - **2026-12-28** — Fix the problems found in review · [aftercall](https://github.com/shreyshrivastava/aftercall) · [view commit](https://github.com/shreyshrivastava/aftercall/commit/69270b5bc7b052763207dda407a3abe09acc4350)
-- **2026-12-28** — Fix the problems found in review · [aftercall](https://github.com/shreyshrivastava/aftercall) · [view commit](https://github.com/shreyshrivastava/aftercall/commit/cdac5390839b7ab6d143d1402c2c4d30a4d245fc)
 <!-- RECENT-COMMITS:END -->
 
 ### Active repositories
 
 <!-- RECENT-REPOS:START -->
+- [bhopal-crime-safety-intelligence](https://github.com/shreyshrivastava/bhopal-crime-safety-intelligence) — Interactive geospatial crime mapping, police proximity analysis, and civic safety intelligence dashboard for Bhopal, MP
 - [aftercall](https://github.com/shreyshrivastava/aftercall) — AI follow-up calls for UK clinical pathways \(prototype, synthetic data only\)
 - [shreyshrivastava](https://github.com/shreyshrivastava/shreyshrivastava) — Config files for my GitHub profile.
-- [bhopal-crime-safety-intelligence](https://github.com/shreyshrivastava/bhopal-crime-safety-intelligence) — Interactive geospatial crime mapping, police proximity analysis, and civic safety intelligence dashboard for Bhopal, MP
 - [Security-agent-Bob-testing](https://github.com/shreyshrivastava/Security-agent-Bob-testing) — Explore the repository and its latest changes.
 - [shreyshrivastava.github.io](https://github.com/shreyshrivastava/shreyshrivastava.github.io) — Explore the repository and its latest changes.
 <!-- RECENT-REPOS:END -->
